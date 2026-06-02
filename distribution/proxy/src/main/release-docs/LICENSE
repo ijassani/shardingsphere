@@ -253,13 +253,13 @@ The text of each license is the standard Apache 2.0 license.
     gson 2.10.1: https://github.com/google/gson, Apache 2.0
     guava 33.4.6-jre: https://github.com/google/guava, Apache 2.0
     HikariCP 4.0.3: https://github.com/brettwooldridge/HikariCP, Apache 2.0
-    jackson-annotations 2.16.1: http://github.com/FasterXML/jackson, Apache 2.0
-    jackson-core 2.16.1: http://github.com/FasterXML/jackson, Apache 2.0
-    jackson-databind 2.16.1: http://github.com/FasterXML/jackson, Apache 2.0
-    jackson-dataformat-xml 2.16.1: https://github.com/FasterXML/jackson-dataformat-xml, Apache 2.0
-    jackson-dataformat-yaml 2.16.1: http://github.com/FasterXML/jackson, Apache 2.0
-    jackson-datatype-jdk8 2.16.1: http://github.com/FasterXML/jackson-modules-java8, Apache 2.0
-    jackson-datatype-jsr310 2.16.1: http://github.com/FasterXML/jackson, Apache 2.0
+    jackson-annotations 2.18.4: http://github.com/FasterXML/jackson, Apache 2.0
+    jackson-core 2.18.4: http://github.com/FasterXML/jackson, Apache 2.0
+    jackson-databind 2.18.4: http://github.com/FasterXML/jackson, Apache 2.0
+    jackson-dataformat-xml 2.18.4: https://github.com/FasterXML/jackson-dataformat-xml, Apache 2.0
+    jackson-dataformat-yaml 2.18.4: http://github.com/FasterXML/jackson, Apache 2.0
+    jackson-datatype-jdk8 2.18.4: http://github.com/FasterXML/jackson-modules-java8, Apache 2.0
+    jackson-datatype-jsr310 2.18.4: http://github.com/FasterXML/jackson, Apache 2.0
     jcl-over-slf4j 1.7.36: https://github.com/qos-ch/slf4j, Apache 2.0
     jetcd-api 0.7.7: https://github.com/etcd-io/jetcd, Apache 2.0
     jetcd-common 0.7.7: https://github.com/etcd-io/jetcd, Apache 2.0
